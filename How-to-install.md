@@ -6,7 +6,7 @@ To download BayeScEnv, go to the [Release page](https://github.com/devillemereui
 Each release contains the source code, and the binaries for all supported platforms (Windows/Mac OS X/Linux).
 
 ##How to install
-### On Windows
+![Windows](http://devillemereuil.legtux.org/?p=147)### On Windows
 Extract the ZIP archive into the folder of your choice. The **binaries** are located in the "bin/win32" folder. Only a 32bits version is provided, which should work **for all Windows version**.
 
 The file "bayescenv.exe" is the **command line, main program**, which comes with a **GUI** named "BayeScEnv_GUI.exe". The GUI executes the command line version and display the information in its own terminal. Thus **both executables should be in the same folder** (with the accompanying DLL files) for the GUI to work. However, the **command line version can be copied anywhere**.
