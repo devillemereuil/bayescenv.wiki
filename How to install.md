@@ -23,7 +23,7 @@ The binary "bayescenv" is the **command line, main program**, which comes with a
 
 The command line version should work **without much dependencies** (apart from the libc). The GUI is **Qt-based and relies on Qt5 to be installed** (on Debian/Ubuntu, installing libqt5widgets5 should install all the Qt dependencies).
 
-### Compile from sources
+## Compile from sources
 For the above-mentioned platforms or any other, **you can always compile the code from sources**.
 
 The **main command-line code** is the "source" folder and depends on **OpenMP being available** (which using recent versions of GCC should not be a problem, apart from some Mac OS X's version). Just enter in the "source" folder and type `make` to compile the code.
