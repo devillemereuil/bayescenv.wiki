@@ -19,6 +19,6 @@ Extract the archive (TAR/GZ or ZIP) into the folder of your choice. The binaries
 
 The command line version should work without much dependencies (apart from the libc). The GUI is Qt-based and relies on Qt5 to be installed (on Debian/Ubuntu, installing libqt5widgets5 should install all the Qt dependencies).
 
-## Compile from sources
+### Compile from sources
 For the above-mentioned platforms or any other, you can always compile the code from sources. The main code is the "source" folder and depends on OpenMP being available (which using recent versions of GCC should not be a problem, apart from some Mac OS X's version). Just enter in the "source" folder and type `make` to compile the code.
 To compile the GUI (in the "GUI/BayeScEnv" folder), a development version of the Qt library should be installed on the system. The easiest way should be to open the file "BayeScEnv.pro" with Qt Creator and let it handle the compilation.
