@@ -7,7 +7,9 @@ Each release contains the source code, and the binaries for all supported platfo
 
 ##How to install
 ### On Windows
-Extract the ZIP archive into the folder of your choice. The binaries are located in the "bin/win32" folder. Only a 32bits version is provided, which should work for all Windows version. The file "bayescenv.exe" is the command line, main program, which comes with a GUI named "BayeScEnv_GUI.exe".The GUI executes the command line version and display the information in its own terminal. Thus both executables should be in the same folder (with the accompanying DLL files) for the GUI to work. However, the command line version can be copied anywhere.
+Extract the ZIP archive into the folder of your choice. The binaries are located in the "bin/win32" folder. Only a 32bits version is provided, which should work for all Windows version.
+
+The file "bayescenv.exe" is the command line, main program, which comes with a GUI named "BayeScEnv_GUI.exe". The GUI executes the command line version and display the information in its own terminal. Thus both executables should be in the same folder (with the accompanying DLL files) for the GUI to work. However, the command line version can be copied anywhere.
 
 Nothing more should be required for the program to work.
 
@@ -15,7 +17,9 @@ Nothing more should be required for the program to work.
 ...
 
 ### On Linux
-Extract the archive (TAR/GZ or ZIP) into the folder of your choice. The binaries are in the "bin/linuxXX" folder where XX stands for 32 or 64 (depending on whether your Linux version is 32bits or 64bits). The binary "bayescenv" is the command line, main program, which comes with a GUI named "BayeScEnv_GUI". The GUI executes the command line version and display the information in its own terminal. Thus, both executables should be in the same folder. However, the command line version can be copied anywhere.
+Extract the archive (TAR/GZ or ZIP) into the folder of your choice. The binaries are in the "bin/linuxXX" folder where XX stands for 32 or 64 (depending on whether your Linux version is 32bits or 64bits).
+
+The binary "bayescenv" is the command line, main program, which comes with a GUI named "BayeScEnv_GUI". The GUI executes the command line version and display the information in its own terminal. Thus, both executables should be in the same folder. However, the command line version can be copied anywhere.
 
 The command line version should work without much dependencies (apart from the libc). The GUI is Qt-based and relies on Qt5 to be installed (on Debian/Ubuntu, installing libqt5widgets5 should install all the Qt dependencies).
 
