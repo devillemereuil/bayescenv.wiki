@@ -4,6 +4,6 @@ This page explain how to install BayeScEnv.
 
 ## On Mac OS X
 
-### On Linux
+## On Linux
 
-# Compile from sources
+## Compile from sources
