@@ -14,7 +14,9 @@ The file "bayescenv.exe" is the **command line, main program**, which comes with
 **Nothing more** should be required for the program to work.
 
 ### On Mac OS X ![](http://devillemereuil.legtux.org/wp-content/uploads/2014/09/apple.jpg)
-...
+On Mac OS X, **only the command line version is available** due to over-complexity arising from dynamically compiling with Qt under the new versions the system (i.e. creating a "bundle"). Any help regarding this issue is more than welcome!
+
+To install the **command line version** just extract the archive (TAR/GZ or ZIP) into the folder of your choice. Go to bin/mac64, and you'll find the binary here, which can be copied anywhere and need to be run in the Terminal.
 
 ### On Linux ![](http://devillemereuil.legtux.org/wp-content/uploads/2014/09/Tux.png)
 Extract the archive (TAR/GZ or ZIP) into the folder of your choice. The **binaries** are in the "bin/linuxXX" folder where XX stands for 32 or 64 (depending on whether your Linux version is 32bits or 64bits).
