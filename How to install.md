@@ -23,7 +23,7 @@ Extract the archive (TAR/GZ or ZIP) into the folder of your choice. The **binari
 
 The binary "bayescenv" is the **command line, main program**, which comes with a **GUI** named "BayeScEnv_GUI". The GUI executes the command line version and display the information in its own terminal. Thus, **both executables should be in the same folder**. However, the **command line version can be copied anywhere**.
 
-The command line version should work **without much dependencies** (apart from the libc). The GUI is **Qt-based and relies on Qt5 to be installed** (on Debian/Ubuntu, installing libqt5widgets5 should install all the Qt dependencies).
+The command line version should work **without dependencies**. The GUI is **Qt-based and relies on Qt5 to be installed** (on Debian/Ubuntu, installing libqt5widgets5 should install all the Qt dependencies).
 
 ## Compile from sources
 For the above-mentioned platforms or any other, **you can always compile the code from sources**.
