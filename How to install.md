@@ -23,7 +23,7 @@ The file BayeScEnv_GUI is the graphical interface, which needs the file "bayesce
 ### On Linux ![](http://devillemereuil.legtux.org/wp-content/uploads/2014/09/Tux.png)
 Extract the archive (TAR/GZ or ZIP) into the folder of your choice. The **binaries** are in the "bin/linuxXX" folder where XX stands for 32 or 64 (depending on whether your Linux version is 32bits or 64bits).
 
-The binary "bayescenv" is the **command line, main program**, which comes with a **GUI** named "BayeScEnv_GUI". The GUI executes the command line version and display the information in its own terminal. Thus, **both executables should be in the same folder**. However, the **command line version can be copied anywhere**.
+The binary "bayescenv" is the **command line, main program**, which comes with a **GUI** named "BayeScEnv_GUI". The GUI executes the command line version and display the information in its own terminal. Thus, **both executables should be in the same folder**. However, the **command line version can be copied anywhere** and can be launch in a Terminal using the command `./bayescenv`.
 
 The command line version should work **without dependencies**. The GUI is **Qt-based and relies on Qt5 to be installed** (on Debian/Ubuntu, installing libqt5widgets5 should install all the Qt dependencies).
 
