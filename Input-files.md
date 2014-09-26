@@ -17,8 +17,10 @@ Thus, here we have 100 loci and 16 populations. Then we indicate that we are sta
 
 ### Dominant data
 For dominant data like AFLP, we get "phenotypes" rather than actual genotypes, thus the file is simpler:
+
     [pop]=1
     1 20 19
     2 20 16
     3 20 18
+
 Here, for locus 1 (i.e. first band), we tested 20 individuals among which 19 had the band. Here we omit to state that 1 individual had not the band. This can be deduced from the numbers above and allow the method to distinguish between dominant and codominant data.
