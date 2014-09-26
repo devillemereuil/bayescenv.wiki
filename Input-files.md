@@ -1,8 +1,8 @@
-# Preparing genotype input files
-## Automatic conversion from other formats
+## Preparing genotype input files
+### Automatic conversion from other formats
 The software [PGDSpider](http://www.cmpg.unibe.ch/software/PGDSpider/) can be easily used to convert many different genotype file formats into the typical format required for the suite GESTE/Bayescan/BayeScEnv (see GESTE/Bayescan) in the website.
 
-## Codominant data
+### Codominant data
 An example for codominant data `data_codominantSNP.txt` is provided in the **test folder**. The input file for codominant data consists in a header defining the number of loci and populations. Then the count of the alleles is provided for population 1:
 `[loci]=100
 
