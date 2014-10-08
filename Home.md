@@ -8,4 +8,4 @@ What do want to know?
 - [How to interpret the output files?](https://github.com/devillemereuil/bayescenv/wiki/Output-files)
 - [I have a specific question!](https://github.com/devillemereuil/bayescenv/wiki/FAQ)
 
-If you want to report an issue you had encountered when using the software, please use the [bugtracker](https://github.com/devillemereuil/bayescenv/issues).
+If you want to report an issue you had encountered when using the software, which is not dealt with in this Wiki, please use the [bugtracker](https://github.com/devillemereuil/bayescenv/issues).
