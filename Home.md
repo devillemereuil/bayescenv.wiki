@@ -10,4 +10,6 @@ What do want to know?
 - [How to interpret the output files?](https://github.com/devillemereuil/bayescenv/wiki/7.-Output-files)
 - [I have a specific question!](https://github.com/devillemereuil/bayescenv/wiki/FAQ)
 
+Please, if anything is unclear on this Wiki, feel free to contact me.
+
 If you want to report an issue you had encountered when using the software, which is not dealt with in this Wiki, please use the [bugtracker](https://github.com/devillemereuil/bayescenv/issues). Try to explain with as much details as possible the system you are on, how you ran the software and the issue encountered.
